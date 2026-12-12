@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://kareemsakroo67-ship-it.github.io/texo-site/sitemap.xml
