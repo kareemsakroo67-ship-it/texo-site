@@ -407,3 +407,5 @@ summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);o
 /* ---------- clearance for the host's floating badge (Netlify, free plan) */
 .ftr__bottom{padding-block-end:64px}
 @media(max-width:1023px){.ftr__bottom{padding-block-end:84px}}
+
+img.cover{object-fit:cover;object-position:top center}
